@@ -16,7 +16,7 @@ stream, per `libs/provably_fair/fair.py`) lives ONCE in the shared engine
 | ⚖️ Published odds | <https://verify.maczo.co/originals/paytables/blackjack.json> |
 | 🔧 Shared engine | <https://github.com/maczo-co/originals-verify> |
 
-- **Bias class:** `uniform` — uses a uniform Fisher-Yates / without-replacement draw — no modulo bias.
+- **Bias class:** `uniform` — maps words without a biased modulo reduction (bit extraction, or a uniform Fisher-Yates / without-replacement draw) — no modulo bias.
 - **Recipe:** 24 ranks drawn (u mod 13); player=[0,2] dealer=[1,3]; hit/stand/double; dealer draws to 17. Fixed pays: lose 0, push 1×, win 2×, blackjack 2.5×; double ×2; insurance +1.5× on dealer natural.
 
 ## Files
